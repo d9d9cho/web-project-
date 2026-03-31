@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <rect width="400" height="250" fill="#f8f9fa"/>
+  <circle cx="100" cy="100" r="30" fill="#4361ee"/>
+  <circle cx="200" cy="100" r="30" fill="#f72585"/>
+  <circle cx="300" cy="100" r="30" fill="#4cc9f0"/>
+  <text x="100" y="160" text-anchor="middle" fill="#2b2d42" font-size="12">Александр</text>
+  <text x="200" y="160" text-anchor="middle" fill="#2b2d42" font-size="12">Екатерина</text>
+  <text x="300" y="160" text-anchor="middle" fill="#2b2d42" font-size="12">Дмитрий</text>
+</svg>

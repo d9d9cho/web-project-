@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebMaster — курс по веб-разработке</title>
+    <meta name="description" content="Интенсивный курс по веб-разработке: HTML, CSS, JavaScript. Создайте свой первый сайт с нуля. Подходит новичкам.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <div class="logo">
+                <img src="assets/img/logo.svg" alt="Логотип WebMaster" width="48" height="48" class="logo__img">
+                <span class="logo__text">WebMaster</span>
+            </div>
+            <nav class="nav" aria-label="Главное меню">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#about" class="nav__link">О курсе</a></li>
+                    <li class="nav__item"><a href="#program" class="nav__link">Программа</a></li>
+                    <li class="nav__item"><a href="#schedule" class="nav__link">Расписание</a></li>
+                    <li class="nav__item"><a href="#calculator" class="nav__link">Калькулятор</a></li>
+                    <li class="nav__item"><a href="#contacts" class="nav__link">Контакты</a></li>
+                    <li class="nav__item"><a href="pages/about.html" class="nav__link">О преподавателе</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero секция (не обязательная, но приятная) -->
+        <section class="hero">
+            <div class="container hero__container">
+                <h1 class="hero__title">Стань веб-разработчиком <span>за 2 месяца</span></h1>
+                <p class="hero__desc">Практический онлайн-курс с живыми занятиями, реальными проектами и поддержкой наставника.</p>
+            </div>
+        </section>
+
+        <!-- О курсе (якорь #about) -->
+        <section id="about" class="section about">
+            <div class="container">
+                <h2 class="section__title">О курсе</h2>
+                <div class="about__grid">
+                    <div class="about__content">
+                        <p><strong>WebMaster</strong> — это курс для тех, кто хочет с нуля освоить <em>frontend-разработку</em> и начать карьеру в IT.</p>
+                        <p>Программа рассчитана на новичков без опыта программирования. Вы изучите:</p>
+                        <ul>
+                            <li><strong>HTML5</strong> — семантическая разметка, доступность (a11y)</li>
+                            <li><strong>CSS3</strong> — Flexbox, Grid, адаптивность, анимации</li>
+                            <li><strong>JavaScript</strong> — основы, DOM, события, работа с API</li>
+                        </ul>
+                        <p>После курса вы сможете создавать <em>адаптивные сайты</em> и будете готовы к стажировке или junior-позиции.</p>
+                    </div>
+                    <div class="about__image">
+                        <img src="assets/img/coding.svg" alt="Студент пишет код за ноутбуком" width="400" height="300">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Программа курса (карточки модулей) -->
+        <section id="program" class="section program">
+            <div class="container">
+                <h2 class="section__title">Программа курса</h2>
+                <div class="cards-grid" id="modulesContainer">
+                    <!-- 6 карточек с data-атрибутами -->
+                    <article class="card" data-level="base" data-duration="2" data-price="150">
+                        <h3 class="card__title">Основы HTML и CSS</h3>
+                        <p class="card__desc">Семантическая разметка, формы, таблицы, Flexbox, работа с макетом.</p>
+                        <p class="card__duration">⏱️ Длительность: 2 недели</p>
+                        <button class="btn card__btn" data-module="Основы HTML и CSS">Добавить в план</button>
+                    </article>
+                    <article class="card" data-level="base" data-duration="2" data-price="200">
+                        <h3 class="card__title">CSS Grid и адаптивность</h3>
+                        <p class="card__desc">Grid-верстка, медиазапросы, мобильные first подход, ретиновые изображения.</p>
+                        <p class="card__duration">⏱️ Длительность: 2 недели</p>
+                        <button class="btn card__btn" data-module="CSS Grid и адаптивность">Добавить в план</button>
+                    </article>
+                    <article class="card" data-level="medium" data-duration="3" data-price="300">
+                        <h3 class="card__title">JavaScript: основы</h3>
+                        <p class="card__desc">Типы данных, функции, циклы, условия, массивы, DOM-манипуляции.</p>
+                        <p class="card__duration">⏱️ Длительность: 3 недели</p>
+                        <button class="btn card__btn" data-module="JavaScript: основы">Добавить в план</button>
+                    </article>
+                    <article class="card" data-level="medium" data-duration="2" data-price="250">
+                        <h3 class="card__title">Работа с API и асинхронность</h3>
+                        <p class="card__desc">Fetch, async/await, обработка ошибок, современный JavaScript (ES6+).</p>
+                        <p class="card__duration">⏱️ Длительность: 2 недели</p>
+                        <button class="btn card__btn" data-module="Работа с API и асинхронность">Добавить в план</button>
+                    </article>
+                    <article class="card" data-level="advanced" data-duration="3" data-price="400">
+                        <h3 class="card__title">React: основы и экосистема</h3>
+                        <p class="card__desc">Компоненты, хуки, роутинг, управление состоянием (React+Redux).</p>
+                        <p class="card__duration">⏱️ Длительность: 3 недели</p>
+                        <button class="btn card__btn" data-module="React: основы и экосистема">Добавить в план</button>
+                    </article>
+                    <article class="card" data-level="advanced" data-duration="2" data-price="350">
+                        <h3 class="card__title">Финальный проект и Git</h3>
+                        <p class="card__desc">Работа с Git, защита дипломного проекта, деплой на хостинг.</p>
+                        <p class="card__duration">⏱️ Длительность: 2 недели</p>
+                        <button class="btn card__btn" data-module="Финальный проект и Git">Добавить в план</button>
+                    </article>
+                </div>
+
+                <!-- Фильтр карточек по уровню + интерактив "Мой план обучения" -->
+                <div class="program__actions">
+                    <div class="filter-group">
+                        <label for="levelFilter">Фильтр по уровню:</label>
+                        <select id="levelFilter" class="filter-select">
+                            <option value="all">Все уровни</option>
+                            <option value="base">Начальный (Base)</option>
+                            <option value="medium">Средний (Medium)</option>
+                            <option value="advanced">Продвинутый (Advanced)</option>
+                        </select>
+                    </div>
+                    <div class="study-plan">
+                        <h3>📘 Мой план обучения</h3>
+                        <ul id="studyPlanList" class="study-plan__list">
+                            <li>Пока ничего не добавлено</li>
+                        </ul>
+                        <button id="clearPlanBtn" class="btn btn--small">Очистить план</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Таблица расписания -->
+        <section id="schedule" class="section schedule">
+            <div class="container">
+                <h2 class="section__title">Расписание занятий</h2>
+                <div class="table-wrapper">
+                    <table class="schedule-table">
+                        <caption>Актуальное расписание потока "Весна 2026"</caption>
+                        <thead>
+                            <tr><th>День</th><th>Время</th><th>Тема</th><th>Формат</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Понедельник</th><td>19:00–21:00</td><td>HTML/CSS: вёрстка макета</td><td>онлайн-вебинар</td></tr>
+                            <tr><th scope="row">Среда</th><td>19:00–21:00</td><td>JavaScript: функции и события</td><td>практика + разбор</td></tr>
+                            <tr><th scope="row">Пятница</th><td>18:00–20:00</td><td>Разбор домашних работ</td><td>воркшоп</td></tr>
+                            <tr><th scope="row">Суббота</th><td>11:00–13:00</td><td>React: компонентный подход</td><td>лекция + код</td></tr>
+                            <tr><th scope="row">Воскресенье</th><td>14:00–16:00</td><td>Консультации / хакертон</td><td>групповая работа</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Калькулятор стоимости -->
+        <section id="calculator" class="section calculator">
+            <div class="container">
+                <h2 class="section__title">Калькулятор стоимости</h2>
+                <div class="calc__form">
+                    <label for="formatSelect">Формат обучения:</label>
+                    <select id="formatSelect">
+                        <option value="standard">Стандарт (запись + чат)</option>
+                        <option value="premium">Премиум (наставник + проверка ДЗ)</option>
+                        <option value="vip">VIP (личные консультации)</option>
+                    </select>
+
+                    <label for="monthsCount">Количество модулей (от 2 до 6):</label>
+                    <input type="number" id="monthsCount" min="2" max="6" value="4" step="1">
+
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="extraOption"> Доп. опция: проверка домашек + карьерный коучинг (+7000₽)
+                    </label>
+
+                    <button id="calcBtn" class="btn">Рассчитать стоимость</button>
+                    <div id="calcResult" class="calc-result">Итоговая стоимость: —</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма записи -->
+        <section id="contacts" class="section form-section">
+            <div class="container">
+                <h2 class="section__title">Запись на курс</h2>
+                <form id="signupForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Имя *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Телефон</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="studyFormat">Формат обучения</label>
+                        <select id="studyFormat" name="studyFormat">
+                            <option value="standard">Стандарт</option>
+                            <option value="premium">Премиум</option>
+                            <option value="vip">VIP</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="comment">Комментарий</label>
+                        <textarea id="comment" rows="3"></textarea>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="consent" required>
+                        <label for="consent">Согласен(на) на обработку персональных данных *</label>
+                    </div>
+                    <button type="submit" class="btn btn--primary">Отправить заявку</button>
+                    <div id="formMessage" class="form-message"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__contacts">
+                <p>📞 +7 (000) 000-00-67</p>
+                <p>✉️ info@webmaster.ru</p>
+                <p>📍 г. Уфа, онлайн-платформа</p>
+            </div>
+            <div class="footer__copyright">
+                <p>&copy; 2026 WebMaster — курс по веб-разработке</p>
+                <a href="#" class="to-top">Наверх ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
